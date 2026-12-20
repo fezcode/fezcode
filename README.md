@@ -91,25 +91,25 @@
 **Languages**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,rust,ts,js,python,cs,c,cpp,java,scala,r,latex,md&perline=13&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,rust,ts,js,python,cs,c,cpp,java,scala,r,latex,md&perline=13&theme=light" />
-  <img alt="Languages" src="https://skillicons.dev/icons?i=go,rust,ts,js,python,cs,c,cpp,java,scala,r,latex,md&perline=13&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Crust%2Cts%2Cjs%2Cpython%2Ccs%2Cc%2Ccpp%2Cjava%2Cscala%2Cr%2Clatex%2Cmd&perline=13&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Crust%2Cts%2Cjs%2Cpython%2Ccs%2Cc%2Ccpp%2Cjava%2Cscala%2Cr%2Clatex%2Cmd&perline=13&theme=light" />
+  <img alt="Languages" src="https://skillicons.dev/icons?i=go%2Crust%2Cts%2Cjs%2Cpython%2Ccs%2Cc%2Ccpp%2Cjava%2Cscala%2Cr%2Clatex%2Cmd&perline=13&theme=dark" />
 </picture>
 
 **Frameworks, UI & Data**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vue,svelte,nodejs,express,bootstrap,postgres,mongodb&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,vue,svelte,nodejs,express,bootstrap,postgres,mongodb&perline=8&theme=light" />
-  <img alt="Frameworks, UI and Data" src="https://skillicons.dev/icons?i=react,vue,svelte,nodejs,express,bootstrap,postgres,mongodb&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Csvelte%2Cnodejs%2Cexpress%2Cbootstrap%2Cpostgres%2Cmongodb&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Csvelte%2Cnodejs%2Cexpress%2Cbootstrap%2Cpostgres%2Cmongodb&perline=8&theme=light" />
+  <img alt="Frameworks, UI and Data" src="https://skillicons.dev/icons?i=react%2Cvue%2Csvelte%2Cnodejs%2Cexpress%2Cbootstrap%2Cpostgres%2Cmongodb&perline=8&theme=dark" />
 </picture>
 
 **Tools & DevOps**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,docker,kubernetes,nginx,jenkins,postman&perline=6&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,docker,kubernetes,nginx,jenkins,postman&perline=6&theme=light" />
-  <img alt="Tools and DevOps" src="https://skillicons.dev/icons?i=git,docker,kubernetes,nginx,jenkins,postman&perline=6&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cdocker%2Ckubernetes%2Cnginx%2Cjenkins%2Cpostman&perline=6&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cdocker%2Ckubernetes%2Cnginx%2Cjenkins%2Cpostman&perline=6&theme=light" />
+  <img alt="Tools and DevOps" src="https://skillicons.dev/icons?i=git%2Cdocker%2Ckubernetes%2Cnginx%2Cjenkins%2Cpostman&perline=6&theme=dark" />
 </picture>
 
 **AI**
@@ -120,9 +120,9 @@
 **IDEs & Editors**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,idea,vim,pycharm,webstorm,rider,clion,visualstudio&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode,idea,vim,pycharm,webstorm,rider,clion,visualstudio&perline=8&theme=light" />
-  <img alt="IDEs and Editors" src="https://skillicons.dev/icons?i=vscode,idea,vim,pycharm,webstorm,rider,clion,visualstudio&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode%2Cidea%2Cvim%2Cpycharm%2Cwebstorm%2Crider%2Cclion%2Cvisualstudio&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode%2Cidea%2Cvim%2Cpycharm%2Cwebstorm%2Crider%2Cclion%2Cvisualstudio&perline=8&theme=light" />
+  <img alt="IDEs and Editors" src="https://skillicons.dev/icons?i=vscode%2Cidea%2Cvim%2Cpycharm%2Cwebstorm%2Crider%2Cclion%2Cvisualstudio&perline=8&theme=dark" />
 </picture>
 
 <br/>
