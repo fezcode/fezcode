@@ -39,9 +39,7 @@
 
 </div>
 
----
-
-### 🌐 Digital Garden & Open Studio
+<br/>
 
 <div align="center">
 
@@ -71,8 +69,6 @@
 <sub>More from the workbench: <a href="https://github.com/fezcode/Airlift">Airlift</a> (C#) · <a href="https://github.com/fezcode/Descry">Descry</a> (C / SDL2) · <a href="https://github.com/fezcode/tivi">tivi</a> (C / raylib) · <a href="https://github.com/fezcode/Tug">Tug</a> (Rust) · <a href="https://github.com/fezcode/sunroom">sunroom</a> (React Daylight UI) · <a href="https://github.com/fezcode?tab=repositories">All repositories ↗</a></sub>
 
 ---
-
-### 🔥 Streak
 
 <div align="center">
 
